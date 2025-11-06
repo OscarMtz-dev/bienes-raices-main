@@ -1,0 +1,28 @@
+# Sistema
+.DS_Store
+thumbs.db
+
+# Node / Gulp
+node_modules/
+npm-debug.log*
+yarn.lock
+.pnpm-store/
+
+# Build (si lo generas en deploy)
+# Si quieres subir lo compilado, quita esta línea:
+build/
+
+# PHP
+vendor/
+composer.lock
+composer.phar
+
+# Entornos / claves
+.env
+.env.*
+.env.local
+*.log
+
+# IDE
+.vscode/
+.idea/
